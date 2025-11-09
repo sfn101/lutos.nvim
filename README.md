@@ -17,7 +17,7 @@ A Neovim plugin that adds a colored vertical bar to the left of the editor windo
 
 ```lua
 {
-  "yourusername/lutos.nvim",
+  "sfn101/lutos.nvim",
   dependencies = {
     "folke/which-key.nvim",
   },
@@ -33,7 +33,7 @@ A Neovim plugin that adds a colored vertical bar to the left of the editor windo
 
 ```lua
 use {
-  "yourusername/lutos.nvim",
+  "sfn101/lutos.nvim",
   requires = { "folke/which-key.nvim" },
   config = function()
     require("lutos").setup({
