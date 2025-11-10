@@ -2,6 +2,12 @@
 
 A Neovim plugin that adds a colored vertical bar to the left of the editor window, inspired by the VSCode Peacock extension. Perfect for visually distinguishing between different workspaces/projects.
 
+
+
+https://github.com/user-attachments/assets/a6b66084-8b95-495b-b3f1-569ae70f935e
+
+
+
 ## Features
 
 - 🎨 **18 color options** including VSCode Peacock-inspired colors
